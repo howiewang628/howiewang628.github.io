@@ -18,8 +18,8 @@
       "topics": [
         {
           "name": {
-            "en": "World Modeling",
-            "zh": "世界建模"
+            "en": "Text-World Modeling",
+            "zh": "文本世界建模"
           },
           "text": {
             "en": "Text games as a test of how well language models simulate interactive worlds.",
@@ -32,7 +32,7 @@
         },
         {
           "name": {
-            "en": "Qualitative Analysis with Language Models",
+            "en": "Qualitative Data Analysis with Language Models",
             "zh": "基于语言模型的质性分析"
           },
           "text": {
@@ -40,8 +40,8 @@
             "zh": "把不同视角之间的分歧视为知识，而不是噪声。"
           },
           "links": {
+            "Subjective Data Annotation": "https://aclanthology.org/2025.hcinlp-1.20/"
             "PerspectiveCoder-LM": "https://github.com/haonanwang628/PerspectiveCoder-LLM",
-            "Position paper": "https://aclanthology.org/2025.hcinlp-1.20/"
           }
         }
       ],
