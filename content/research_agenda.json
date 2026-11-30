@@ -40,8 +40,8 @@
             "zh": "把不同视角之间的分歧视为知识，而不是噪声。"
           },
           "links": {
-            "Subjective Data Annotation": "https://aclanthology.org/2025.hcinlp-1.20/"
-            "PerspectiveCoder-LM": "https://github.com/haonanwang628/PerspectiveCoder-LLM",
+            "Subjective Data Annotation": "https://aclanthology.org/2025.hcinlp-1.20/",
+            "PerspectiveCoder-LM": "https://github.com/haonanwang628/PerspectiveCoder-LLM"
           }
         }
       ],

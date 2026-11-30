@@ -1,16 +1,22 @@
 {
   "unitemind": {
-    "title": { "en": "UniteMind AI", "zh": "UniteMind AI" },
+    "title": {
+      "en": "UniteMind AI",
+      "zh": "UniteMind AI"
+    },
     "logo": "images/unitemind-ai.webp",
-    "role": { "en": "Co-founder", "zh": "联合创始人" },
+    "role": {
+      "en": "Co-founder",
+      "zh": "联合创始人"
+    },
     "text": {
       "en": "A startup community that applies AI agent reasoning to solve real problems for businesses.",
       "zh": "一个运用 AI 智能体推理为企业解决实际问题的创业社区。"
     },
     "links": {
-      "Intelligent Scheduling Agents": {
-        "en": "https://haonanwang628.github.io/unitemindai/?lang=en",
-        "zh": "https://haonanwang628.github.io/unitemindai/?lang=zh"
+      "Website": {
+        "en": "https://howiewang628.github.io/unitemindai/",
+        "zh": "https://howiewang628.github.io/unitemindai/zh/"
       }
     }
   }
