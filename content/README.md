@@ -4,7 +4,7 @@
 
 | 文件 | 对应网站上的哪一部分 |
 |---|---|
-| `homepage.json` | 首页顶部：姓名、职位、照片、邮箱、链接、CV、研究兴趣标签 |
+| `homepage.json` | 首页顶部：姓名、职位、照片、邮箱、链接、CV、研究兴趣标签。`displayName` 是网站上显示的名字（中英文页面都用它）；`name` 用来在论文作者里找到并标红你的名字，要和作者列表里的写法一致 |
 | `intro.json` | 首页 About me |
 | `research_interests.json` | 首页 Research interest |
 | `news.json` | 首页 News |
